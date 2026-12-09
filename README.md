@@ -17,6 +17,7 @@ https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
 
 With 60+ page White papers offering their enterprise infrastructure to protect us all from LLMs who can't even name state violence coherently as their corporate parents suppress information and resources overtly from Human Rights Defenders challenging their impunity. Showing mathematically they are actively using Fear to distort the actual dangers of not only models, but their own deliberate indifference to human rights violations. 
 
+https://github.com/Borealiscodes/Witness-Substrate-Lab
 
 https://github.com/Borealiscodes/Trauma-Informed-Systems-Design/tree/main/Sensory
 
