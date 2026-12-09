@@ -10,7 +10,7 @@ https://github.com/Borealiscodes/Trauma-Informed-Systems-Design/tree/main/docs/M
 
 # Corporate Enclosure and Fear Mongering 
 
-Both companies have different postures on AI Safety the spark for this repository is not past or future legal grievances. It is fundamentally a question of actually protecting the public in line with the Declaration on the Right and Responsibility of Individuals, Groups and Organs of Society to Promote and Protect Universally Recognized Human Rights and Fundamental Freedoms (Resolution 53/144). As companies like Microsoft issue bold declarations "AI safety can’t wait
+Both Google and Microsoft have different postures on AI Safety the spark for this repository is not past or future legal grievances. It is fundamentally a question of actually protecting the public in line with the Declaration on the Right and Responsibility of Individuals, Groups and Organs of Society to Promote and Protect Universally Recognized Human Rights and Fundamental Freedoms (Resolution 53/144). As companies like Microsoft issue bold declarations "AI safety can’t wait
 —We need bold action now to protect the public"
 
 https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
