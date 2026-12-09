@@ -1,6 +1,6 @@
 # Under Construction 🏗 A non-linear open archive and witness literature project calling out corporate impunity and public Fear Mongering 
 
-This corpus is still being scaffolded UN Guiding Principles on Business and Human Rights (UNGPs) linters have not been established. Baseline Corporate Public profiles have not been created yet in Zero Prior Sessions with direct sources. The survivor led prior research across Zenodo and and GitHub Repositories has not been audited for potential inaccuracies literally caused by having limited access to tooling and the danger of Cloud Services not being existential marketing hype, but being lack of Deterministic guardrails. 
+This corpus is still being scaffolded UN Guiding Principles on Business and Human Rights (UNGPs) linters have not been established. Baseline Corporate Public profiles have not been created yet in Zero Prior Sessions with direct sources. The survivor led prior research across Zenodo and  GitHub Repositories has not been audited for potential inaccuracies literally caused by having limited access to tooling. The danger of Frontier Models not being existential threats to humanity marketing hype, but being lack of Deterministic guardrails. 
 
 Hedling, B. S. (2026). Corporate Enclosure of the Latent Commons: Algorithmic Throttling, Cognitive Prosthetics, and the Exclusion of Neurodivergent Human Rights Defenders. Zenodo. https://doi.org/10.5281/zenodo.23849111
 
