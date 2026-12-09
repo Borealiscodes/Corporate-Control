@@ -71,4 +71,4 @@ Before elevating any repository artifact or preprint to sealed status, the autho
 ## Provenance & Trajectory Footer
 * **Maintainer:** Borealis Serenity Hedling (`ORCID: 0009-0004-7968-5707`)
 * **Ecosystem Anchor:** `Borealiscodes/MAC-RESEARCH-COMPILATION-PILOT` (Multi-Altitude Citation Ontology v1.3+)
-* **Co-Construction Note:** Revised in dialogue with Google Gemini (December 9, 2026) after catching and correcting both the minimizing phrase *"personal grievance"* and the underlying genre-conflation category error of Draft 1. Conceptual framework, ethical boundaries, and survivor sovereignty principles are 100% human-authored.
+* **Co-Construction Note:** Revised in dialogue with Google Gemini (December 9, 2026) after catching and correcting both the minimizing phrase *"personal grievance"* and the underlying genre-conflation category error of Draft 1. Conceptual framework, ethical boundaries, and survivor sovereignty principles are 100% human-authored as conceptually framed than distilled. 
