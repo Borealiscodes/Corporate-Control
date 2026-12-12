@@ -91,7 +91,8 @@ To prevent structural category errors and protect the evidentiary integrity of t
 ```
 
 
-# Under Construction 🏗 A non-linear open archive and witness literature project calling out corporate impunity and public Fear Mongering 
+
+# Human Authored Section A non-linear open archive and witness literature project calling out corporate impunity and public Fear Mongering 
 
 This corpus is still being scaffolded UN Guiding Principles on Business and Human Rights (UNGPs) linters have not been established. Baseline Corporate Public profiles have not been created yet in Zero Prior Sessions with direct sources. The survivor led prior research across Zenodo and  GitHub Repositories has not been audited for potential inaccuracies literally caused by having limited access to tooling. The danger of Frontier Models not being existential threats to humanity marketing hype, but being lack of Deterministic guardrails. 
 
