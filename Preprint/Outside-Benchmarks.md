@@ -1,5 +1,7 @@
 # Scale-Normalized Metric Magnitude and Geometric Provenance: External Empirical Falsification of Arbitrary Threshold Governance (`standardgalactic/corpus-engine` Commits `8888347` & `0b0b314`)
 
+**Author:** Borealis Serenity Hedling with assistance from Google Gemini 
+**In Dialogue with:** Flyxion 
 **Series:** Witness Substrate Lab — External Source Synthesis & Roadmap Audit  
 **Target Repository:** `Borealiscodes/Corporate-Control`  
 **External Primary Artifacts:** `standardgalactic/corpus-engine` (`commits 8888347` & `0b0b314`, Dec 12, 2026)  
