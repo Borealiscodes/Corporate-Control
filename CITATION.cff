@@ -1,0 +1,226 @@
+cff-version: 1.2.0
+title: "Corporate-Control: Primary-Source Falsification & SHA-256 Witness Ledger"
+message: "If you use this falsification harness, corpus ledger, or cross-repository evidence anchors, please cite as below."
+type: software
+authors:
+  - family-names: "Hedling"
+    given-names: "Borealis Serenity"
+    orcid: "https://orcid.org/0009-0004-7968-5707"
+    alias: "Borealiscodes"
+repository-code: "https://github.com/Borealiscodes/Corporate-Control"
+license: "CC-BY-4.0"
+version: "1.0.0"
+date-released: "2026-12-14"
+keywords:
+  - "human-rights"
+  - "ungps"
+  - "gdpr"
+  - "transnational-repression"
+  - "state-responsibility"
+  - "digital-sovereignty"
+  - "formal-verification"
+  - "lean4"
+  - "cellular-sheaves"
+  - "logit-steering"
+  - "provenance"
+  - "ai-governance"
+
+references:
+  # --- External Peer-Reviewed Mathematical & Mechanistic Interpretability Literature ---
+  - type: article
+    title: "The Statistical Analysis of Compositional Data"
+    authors:
+      - family-names: "Aitchison"
+        given-names: "John"
+    journal: "Journal of the Royal Statistical Society: Series B (Methodological)"
+    volume: 44
+    issue: 2
+    start: 139
+    end: 177
+    year: 1982
+    doi: "10.1111/j.2517-6161.1982.tb01195.x"
+
+  - type: article
+    title: "Toward a Spectral Theory of Cellular Sheaves"
+    authors:
+      - family-names: "Hansen"
+        given-names: "Jakob"
+      - family-names: "Ghrist"
+        given-names: "Robert"
+    journal: "Journal of Applied and Computational Topology"
+    volume: 3
+    issue: 4
+    start: 315
+    end: 358
+    year: 2019
+    doi: "10.1007/s41468-019-00038-7"
+
+  - type: article
+    title: "Measuring Diversity: The Importance of Species Similarity"
+    authors:
+      - family-names: "Leinster"
+        given-names: "Tom"
+      - family-names: "Cobbold"
+        given-names: "Christina A."
+    journal: "Ecology"
+    volume: 93
+    issue: 3
+    start: 477
+    end: 489
+    year: 2012
+    doi: "10.1890/10-2402.1"
+
+  - type: article
+    title: "The Magnitude of Metric Spaces"
+    authors:
+      - family-names: "Leinster"
+        given-names: "Tom"
+    journal: "Documenta Mathematica"
+    volume: 18
+    start: 857
+    end: 905
+    year: 2013
+    doi: "10.4171/dm/422"
+
+  - type: article
+    title: "The Linear Representation Hypothesis and the Geometry of Large Language Models"
+    authors:
+      - family-names: "Park"
+        given-names: "Kiho"
+      - family-names: "Choe"
+        given-names: "Yo Joong"
+      - family-names: "Veitch"
+        given-names: "Victor"
+    year: 2024
+    doi: "10.48550/arXiv.2311.03658"
+
+  - type: article
+    title: "Representation Engineering: A Top-Down Approach to AI Transparency"
+    authors:
+      - family-names: "Zou"
+        given-names: "Andy"
+    year: 2023
+    doi: "10.48550/arXiv.2310.01405"
+
+  - type: article
+    title: "Sparse Autoencoders Find Highly Interpretable Features in Language Models"
+    authors:
+      - family-names: "Cunningham"
+        given-names: "Hoagy"
+    year: 2023
+    doi: "10.48550/arXiv.2309.08600"
+
+  - type: article
+    title: "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning"
+    authors:
+      - family-names: "Bricken"
+        given-names: "Temple"
+    journal: "Transformer Circuits Thread"
+    year: 2023
+    url: "https://transformer-circuits.pub"
+
+  - type: article
+    title: "Training Large Language Models to Reason in a Continuous Latent Space"
+    authors:
+      - family-names: "Hao"
+        given-names: "Shibo"
+    year: 2024
+    doi: "10.48550/arXiv.2412.06769"
+
+  - type: article
+    title: "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach"
+    authors:
+      - family-names: "Geiping"
+        given-names: "Jonas"
+    year: 2025
+    doi: "10.48550/arXiv.2502.05171"
+
+  # --- External Theoretical & Empirical Counter-Test Benchmarks (Flyxion) ---
+  - type: article
+    title: "Partial Evaluation Without Semantic Guarantees"
+    authors:
+      - name: "Flyxion"
+    year: 2026
+    month: 12
+    notes: "Override-Anchor: non-DOI monograph; refutes self-applicable recursive self-improvement without independent verification (Prop. 5, Thm. 1), scalar threshold adequacy (Prop. 6), concealed domain contraction (§7, §11), and proprietary cloud lock-in (§19, §21)."
+
+  - type: article
+    title: "The Preservation of Heterogeneity"
+    authors:
+      - name: "Flyxion"
+    year: 2026
+    month: 12
+    notes: "Override-Anchor: non-DOI monograph; proves unbounded failure-probability divergence across identical pairwise similarity matrices (Prop. 4, Prop. 7, 30,000-family simulation) and distinguishes redundancy from structural degeneracy (§6–§9)."
+
+  - type: software
+    title: "corpus-engine: Scale Normalization & Similarity-Sensitive Magnitude"
+    authors:
+      - name: "Flyxion"
+    year: 2026
+    month: 12
+    commit: "0b0b314c6ac9e04011fdde77ae4784a2afa5ddff"
+    repository-code: "https://github.com"
+    notes: "Override-Anchor: commits 8888347 & 0b0b314; demonstrates 132-fold uncentered bandwidth distortion and provenance-preserving geometric near-duplicate isolation across 1,414 manuscripts."
+
+  - type: software
+    title: "reference-geometry: Representational Adequacy & Override Resolution"
+    authors:
+      - name: "Flyxion"
+    year: 2026
+    month: 12
+    repository-code: "https://github.com"
+    notes: "Override-Anchor: models deterministic non-DOI override logging (resolve_overrides.py) and pairwise similarity ambiguity."
+
+  # --- Frozen Internal Evidence Anchors (Borealiscodes) ---
+  - type: software
+    title: "epistemic-substrate-lab (v1–v9.1)"
+    authors:
+      - family-names: "Hedling"
+        given-names: "Borealis Serenity"
+        orcid: "https://orcid.org"
+    year: 2026
+    commit: "6de5397"
+    repository-code: "https://github.com"
+    notes: "Frozen Evidence Anchor: zero-sorry Lean 4 proofs, zero-allocation Julia Riemannian/sheaf integrators, zero-crate Rust gate, L22->L23 exit twist (71.47 deg Qwen2.5-0.5B; 50.59 deg Pythia-1.4B), and coupled ambient repair (2.83e-14)."
+
+  - type: report
+    title: "Technical and Mathematical Audit of Volume1.md and Cross-Integration Errata"
+    authors:
+      - family-names: "Hedling"
+        given-names: "Borealis Serenity"
+        orcid: "https://orcid.org"
+    year: 2026
+    month: 12
+    commit: "69132848df8d2cffd6a1cd83deb632d7c39780d1"
+    url: "https://github.com"
+    notes: "Frozen Evidence Anchor: formalizes Mathematical Honesty Constraint (rho = r/N < 1 => safe_for_inference = false) and four formal errata."
+
+  - type: software
+    title: "ndh-mimeograph-engine: Air-Gapped Witness Literature Engine & Pre-Softmax Prefix-Trie Masker"
+    authors:
+      - family-names: "Hedling"
+        given-names: "Borealis Serenity"
+        orcid: "https://orcid.org"
+    year: 2026
+    month: 12
+    commit: "ea4cfd3"
+    doi: "10.5281/zenodo.24559549"
+    repository-code: "https://github.com"
+    notes: "Frozen Evidence Anchor: 10/10 CI passing in 49,805 bytes; stateful BPE prefix-trie masker (src/prefix_trie_mask.js, 3,073 bytes) and 0 B egress loopback lock."
+
+  # --- Primary Policy & Legal Docket Overrides (Non-DOI) ---
+  - type: report
+    title: "AI Safety Can't Wait: A Framework for Bold Action to Protect the Public"
+    authors:
+      - name: "Microsoft Corporation"
+    year: 2026
+    month: 12
+    date-released: "2026-12-08"
+    notes: "Override-Anchor: Doc-ID MSFT-ASCW-2026-12-08; primary policy target awaiting local SHA-256 paragraph extraction (corpus/msft_whitepaper_2026.jsonl)."
+
+  - type: generic
+    title: "UK v Secretary of State for the Home Department (AI hallucinations; supervision; Hamid)"
+    authors:
+      - name: "Upper Tribunal (Immigration and Asylum Chamber)"
+    year: 2026
+    notes: "Override-Anchor: Docket [2026] UKUT 81 (IAC); establishes privilege waiver and public-domain disclosure risk upon uploading confidential records to cloud AI."
