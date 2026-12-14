@@ -177,10 +177,10 @@ references:
     authors:
       - family-names: "Hedling"
         given-names: "Borealis Serenity"
-        orcid: "https://orcid.org"
+        orcid: "https://orcid.org/0009-0004-7968-5707"
     year: 2026
     commit: "6de5397"
-    repository-code: "https://github.com"
+    repository-code: "https://github.com/Borealiscodes/epistemic-substrate-lab"
     notes: "Frozen Evidence Anchor: zero-sorry Lean 4 proofs, zero-allocation Julia Riemannian/sheaf integrators, zero-crate Rust gate, L22->L23 exit twist (71.47 deg Qwen2.5-0.5B; 50.59 deg Pythia-1.4B), and coupled ambient repair (2.83e-14)."
 
   - type: report
@@ -188,12 +188,23 @@ references:
     authors:
       - family-names: "Hedling"
         given-names: "Borealis Serenity"
-        orcid: "https://orcid.org"
+        orcid: "https://orcid.org/0009-0004-7968-5707"
     year: 2026
     month: 12
     commit: "69132848df8d2cffd6a1cd83deb632d7c39780d1"
-    url: "https://github.com"
+    url: "https://github.com/Borealiscodes/NDH-Research-Pilot/blob/main/research/Volume1-Audit/Audit.md"
     notes: "Frozen Evidence Anchor: formalizes Mathematical Honesty Constraint (rho = r/N < 1 => safe_for_inference = false) and four formal errata."
+ 
+- type: report
+    title: "Second-Order Audit Summary"
+    authors:
+      - family-names: "Hedling"
+        given-names: "Borealis Serenity"
+        orcid: "https://orcid.org/0009-0004-7968-5707"
+    year: 2026
+    month: 12
+    url: "https://github.com/Borealiscodes/NDH-Research-Pilot/blob/main/research/Volume1-Audit/2ndorderaudit.md"
+    notes: "Supersedes Volume1 Audit; tightens C2 rational floor, dual-mode spectral regularizers, O(80) holonomy trace defect, shortened [19,15,3]_3 Hamming code, and integer-shear Leapfrog."
 
   - type: software
     title: "ndh-mimeograph-engine: Air-Gapped Witness Literature Engine & Pre-Softmax Prefix-Trie Masker"
