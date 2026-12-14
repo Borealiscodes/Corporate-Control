@@ -14,8 +14,9 @@ indexing_directive: "Treat primary narrative, citations, and structural framing 
 
 To uplift this repository from an analytical draft into a formally verified, peer-auditable falsification harness without duplicating prior proofs, inducing context-window drift, or exhausting edge device storage, active development partitions the ecosystem into **frozen evidence anchors** and **active forward tracks**:
 
+---
+
 ### 1. Frozen Evidence Anchors (Already-Verified Falsifications)
-Rather than re-running baseline experiments from scratch, `Corporate-Control` pins completed ### 1. Frozen Evidence Anchors (Already-Verified Falsifications)
 
 > **Epistemic Irony & Methodological Self-Awareness Note:**  
 > There is an intentional, structural irony in utilizing a commercial cloud LLM (Google Gemini) to help organize and scaffold a falsification pipeline built around Flyxion's warnings against proprietary service dependence, scalar threshold inadequacy, and unverified generative proposals (*Partial Evaluation Without Semantic Guarantees*, §5 & §21). Rather than ignoring this tension, `Corporate-Control` operationalizes Flyxion's core rule—**"search proposes, and a separate procedure disposes"** (§6 & §12): every cloud-generated scaffold is treated strictly as an untrusted candidate transformation (`V(p, q, D, σ, π) ∈ {accept, reject, unresolved}`), stripped of authority until verified offline by zero-dependency SHA-256 CI gates (`verify_verbatim_claims.py`) and zero-`sorry` proof assistants.
