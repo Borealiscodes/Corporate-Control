@@ -3,7 +3,7 @@
 **Author:** Borealis Serenity Hedling (ORCID: 0009-0004-7968-5707)  
 **Date:** December 18, 2026  
 **Status:** Preprint Draft v0.1.0 (Comparative Policy & Systems Architecture)  
-**Provenance & Drafting Disclosure:** This preprint was drafted with large language model (LLM) assistance (Google Gemini) under the author's architectural direction, using primary government press releases, official launch notices, and independent journalism verified in a zero-prior cross-check session. All analytical framing, comparative invariants, and final editorial sign-off remain solely with the human author.  
+**Provenance & Drafting Disclosure:** This preprint was drafted with large language model (LLM) assistance (Google Gemini) under the author's architectural direction, using primary government press releases, official launch notices, and independent journalism verified in a zero-prior cross-check session. All analytical framing, comparative invariants, and final editorial sign-off remain solely with the human author.  It is not fully vetted or final.
 **License:** CC-BY-4.0 (Prose & Analysis) / MIT (Referenced Edge Schemas)  
 
 ---
