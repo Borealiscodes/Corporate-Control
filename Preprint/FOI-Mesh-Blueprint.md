@@ -42,10 +42,13 @@ GitHub Actions cron workflows can run lightweight, zero-dependency Python stdlib
 * Poll RSS/HTML feeds of proactive disclosure portals (`open.go.kr`, `WhatDoTheyKnow`, `AskTheEU`, `MuckRock` public APIs) for matching keywords and commit diff alerts.
 * Flag approaching statutory appeal windows (e.g., 7-day, 30-day, or 90-day administrative appeal deadlines) via repository issues.
 
-### 2.3 Binary-Bloat Hygiene (`External Release Assets` vs. Core Git)
-Drawing on the `NDH-Meta-Systems` binary-bloat audit (`memnet-specimen`), grassroots FOI repositories must **never commit multi-megabyte PDF dumps directly into core Git history**. Instead:
-* Core Git stores **only** lightweight YAML manifests, extracted plain-text transcripts, SHA-256 checksums, and structured metadata (`< 5 MB` total clone size).
-* Raw PDF disclosures are attached to **GitHub Releases**, **Zenodo deposits** (minting permanent DOIs), or **DocumentCloud** links, ensuring researchers on low-storage ARM64/Termux devices can clone and audit the entire index in seconds.
+### 2.3 Hybrid Binary-Bloat Hygiene (`corpus/pdfs/` Sparse-Checkout + Archival Releases)
+Drawing on the `NDH-Meta-Systems` binary-bloat audit (`memnet-specimen`), grassroots FOI repositories must prevent multi-megabyte PDF dumps from saturating low-storage ARM64/Termux devices during routine cloning while still keeping active case files accessible in one coherent tree:
+
+* **Segregated Text vs. Binary Directories:** Core metadata—YAML request manifests (`manifests/`), extracted plain-text transcripts (`transcripts/`), SHA-256 checksums, and stdlib indexing tools (`tools/`)—is kept strictly under `< 5 MB` total. All raw binary scans are quarantined inside a dedicated `corpus/pdfs/` folder (marked `*.pdf binary` in `.gitattributes`).
+* **On-Demand Sparse & Blobless Mobile Cloning:** Auditors on constrained devices clone only the lightweight text index in seconds (`git clone --depth 1 --filter=blob:none --sparse <repo> && git sparse-checkout set manifests transcripts tools`), pulling individual files from `corpus/pdfs/` on demand (`git sparse-checkout add corpus/pdfs/<file>.pdf`) without downloading the entire binary archive.
+* **Long-Term Volume Bundling:** Once a multi-document investigation exceeds comfortable repository limits (`> 250 MB`), finalized PDF volumes are bundled into **Zenodo deposits** (minting permanent DOIs) or **GitHub Releases**, keeping active Git trees agile for mobile contributors.
+
 
 ---
 
