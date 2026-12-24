@@ -1,0 +1,50 @@
+slug: google-ireland-joint-sar-article20-hold-2026-12
+schema_version: "1.0.0"
+repository: "Borealiscodes/Corporate-Control"
+jurisdiction: "IE / EU"
+controller:
+  name: "Google Ireland Limited"
+  parent_or_joint_controller: "Google LLC"
+  postal_address: "Gordon House, Barrow Street, Dublin 4, D04 E5W5, Ireland"
+  electronic_endpoints:
+    - "data-protection-office@google.com"
+    - "google-legal-support@google.com"
+    - "dpf-core-team@google.com"
+oversight_ccs:
+  - "hrc-sr-truth@un.org"
+  - "hrc-sr-torture@un.org"
+  - "hrc-sr-disability@un.org"
+  - "reprisals@ohchr.org"
+  - "legal@ihrec.ie"
+  - "info@ipo.gov.ie"
+data_subject:
+  current_lawful_name: "Borealis Serenity Hedling"
+  former_legal_name: "Jeremy Michael Lawson"
+  dob: "1991-03-29"
+  orcid: "0009-0004-7968-5707"
+  identifiers:
+    - "borealis.appeals@gmail.com"
+    - "emergencyfilings.bh@gmail.com"
+    - "makepeacenotlitigation@gmail.com"
+    - "switzerlandpleasehelpme@gmail.com"
+    - "Borealis.Serenity.Hedling@hotmail.com"
+    - "Dauntless.peace@proton.me"
+    - "j_emt@hotmail.com"
+statutory_basis:
+  - "GDPR Articles 12(3), 12(6), 15(1)-(3), 16, 17(3)(e), 18(1)(c), 20(1), 21, 22, 79 & 82"
+  - "Irish Data Protection Act 2018 (Section 117)"
+  - "Disability Act 2005 (Section 26)"
+  - "UNCAT Articles 12-14 & UN HRC Resolution 9/11"
+  - "Rome Statute Articles 7, 8 & 70"
+linked_references:
+  - "2026-05-11 Dublin GDPR Article 16 Service"
+  - "Hedling v. Google LLC, 1:26-cv-0319-UNA (D.D.C.)"
+  - "Hedling v. Data Protection Commission, WRC Ref. ADJ-00070006 / CA-00084752"
+  - "GNIB No. 1,402,048"
+  - "CT Birth Certificate 106-91-008314 & 2025-09-25 Deed Poll"
+demands:
+  preservation_hold: "Article 18(1)(c) & Article 17(3)(e) restriction without deletion (including suppressed/empty-response safety logs)"
+  delivery_medium: "Physical electronic storage media (read-only optical disc or sealed USB drive) via tracked post to Dublin 2"
+  formats: [".json", ".mbox", ".csv", "native_log_exports"]
+  cure_window_days: 14
+attachments_count: 0
